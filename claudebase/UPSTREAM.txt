@@ -1,0 +1,2 @@
+Copied unmodified from https://github.com/luckkim123/claudebase (MIT)
+commit f6ba1729f0d235a65aa08e5d3e3ede18c4c16343

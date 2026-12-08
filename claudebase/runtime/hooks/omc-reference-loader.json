@@ -1,0 +1,14 @@
+{
+  "_comment": "OMC reference catalog auto-loader. Deployed by install.sh into the project-scope .claude/settings.json of each directory listed under projectTargets in ~/.claude/settings.local.json (no default list; see installer/lib/project_hooks.sh). The marker string 'OMC_REFERENCE_AUTO_LOAD' in the command lets install.sh detect existing installations for idempotent updates.",
+  "SessionStart": [
+    {
+      "matcher": "startup|resume|clear|compact",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "# OMC_REFERENCE_AUTO_LOAD\npython3 ~/claudebase/runtime/hooks/omc-reference-emit.py"
+        }
+      ]
+    }
+  ]
+}
