@@ -1,0 +1,62 @@
+{
+  "_comment": "DGHarness per-machine overrides. claudebase's installer merges this over config/settings.json and renders ~/.claude/settings.json. install.sh adds env.PATH for the target machine.",
+  "model": "sonnet",
+  "tui": "fullscreen",
+  "enabledPlugins": {
+    "axlabs-mckinsey-pptx@axlabs": true,
+    "commit-commands@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "learning-output-style@claude-plugins-official": true,
+    "context7@claude-plugins-official": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": true,
+    "pr-review-toolkit@claude-plugins-official": true,
+    "remotion@remotion": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "marketing-skills@marketingskills": true,
+    "claude-bughunter@elementalsouls": true
+  },
+  "effortLevel": "xhigh",
+  "extraKnownMarketplaces": {
+    "remotion": {
+      "source": {
+        "source": "github",
+        "repo": "remotion-dev/claude-code-plugin"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "elementalsouls": {
+      "source": {
+        "source": "github",
+        "repo": "elementalsouls/Claude-BugHunter"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-fable-5-1": {
+      "effortLevel": "xhigh"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "switchModelsOnFlag": false,
+  "omcHud": {
+    "contextLimitWarning": {
+      "autoCompact": true
+    }
+  }
+}
